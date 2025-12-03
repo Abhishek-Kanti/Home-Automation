@@ -1,0 +1,118 @@
+:root {
+  --bg: #0f1724;
+  --card: #0b1220;
+  --accent: #10b981;
+  --danger: #ef4444;
+  --muted: #9ca3af;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #071024 0%, #081428 100%);
+  color: #e6eef8;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  width: min(560px, 94vw);
+  background: rgba(255, 255, 255, 0.02);
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 6px 30px rgba(2, 6, 23, 0.6);
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 18px;
+  font-size: 20px;
+}
+
+/* -------------------------
+   UPDATED BUTTONS SECTION
+-------------------------- */
+
+.buttons {
+  display: flex;
+  flex-direction: column;      /* stack vertically */
+  justify-content: center;
+  align-items: center;         /* center horizontally */
+  gap: 18px;                   /* spacing between buttons */
+  margin-bottom: 20px;
+}
+
+.btn {
+  width: 220px;                /* BIGGER button */
+  padding: 18px 24px;
+  border-radius: 12px;
+  border: 0;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 
+    transform 0.10s ease,
+    box-shadow 0.15s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+}
+
+.btn:active {
+  transform: scale(0.95);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+/* KEEPING YOUR ORIGINAL COLORS */
+
+.btn-on {
+  background: linear-gradient(180deg, #10b981 0%, #059669 100%);
+  color: #02120a;
+}
+
+.btn-off {
+  background: linear-gradient(180deg, #ef4444 0%, #dc2626 100%);
+  color: #ffffff;
+}
+
+/* ------------------------- */
+
+.status {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.help {
+  margin-top: 14px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* -------- ESP32 Indicator -------- */
+
+.indicator {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: grey;
+  box-shadow: 0 0 6px rgba(255,255,255,0.2);
+  transition: background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.indicator.online {
+  background: #10b981; /* green */
+  box-shadow: 0 0 10px rgba(16,185,129,0.8);
+}
+
+.indicator.offline {
+  background: #555; /* grey */
+  box-shadow: 0 0 6px rgba(0,0,0,0.4);
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>ON / OFF -> Firebase Realtime DB</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<main class="container">
+<h1>Light Control</h1>
+
+<div id="esp-indicator-row" style="display:flex; justify-content:center; align-items:center; gap:10px; margin-bottom:18px;">
+  <div id="esp-indicator" class="indicator offline"></div>
+  <span id="esp-status-text">ESP32: Checking...</span>
+</div>
+
+<div class="buttons">
+<button id="btn-on" class="btn btn-on" aria-pressed="false">ON</button>
+<button id="btn-off" class="btn btn-off" aria-pressed="false">OFF</button>
+</div>
+
+
+<div id="status" class="status" aria-live="polite">Ready</div>
+
+
+
+<footer class="appName">LazySwitch</footer>
+</main>
+
+
+<!-- main.js is a module that imports Firebase SDK via CDN -->
+<script type="module" src="main.js"></script>
+</body>
+</html>
