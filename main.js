@@ -36,7 +36,7 @@ const espStatusText = document.getElementById('esp-status-text');    // text bes
 const espLastSeenEl = document.getElementById('esp-lastseen');       // last seen timestamp (optional)
 
 // Config: how many seconds without update => considered offline
-const ONLINE_THRESHOLD_SECONDS = 10;
+const ONLINE_THRESHOLD_SECONDS = 6;
 
 function showStatus(msg, isError = false) {
   if (!status) return;
