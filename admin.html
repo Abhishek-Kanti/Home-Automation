@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin Panel – LazySwitch</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+<main class="container">
+    <h1>Admin Panel</h1>
+
+    <div id="admin-only" style="display:none;">
+        <h3>Approved Users</h3>
+        <div id="approved-users"></div>
+
+        <h3 style="margin-top:20px;">Access Requests</h3>
+        <div id="access-requests"></div>
+    </div>
+
+    <div id="not-admin" style="display:none; color:salmon;">
+        You are not authorized to view this page.
+    </div>
+
+    <div class="admin-actions">
+    <button id="logout-btn" class="btn">Logout</button>
+    </div>
+</main>
+
+<script type="module" src="admin.js"></script>
+</body>
+</html>

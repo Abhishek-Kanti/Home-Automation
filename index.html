@@ -8,24 +8,58 @@
 </head>
 <body>
 <main class="container">
-<h1>Light Control</h1>
+  <h1>Light Control</h1>
 
-<div id="esp-indicator-row" style="display:flex; justify-content:center; align-items:center; gap:10px; margin-bottom:18px;">
-  <div id="esp-indicator" class="indicator offline"></div>
-  <span id="esp-status-text">ESP32: Checking...</span>
-</div>
+  <!-- LOGIN SECTION -->
+  <div id="login-section">
+    <p style="margin-bottom:20px;">Sign in to control Abhishek's room light</p>
+    <button id="login-btn" class="btn btn-on">Sign in with Google</button>
+  </div>
 
-<div class="buttons">
-<button id="btn-on" class="btn btn-on" aria-pressed="false">ON</button>
-<button id="btn-off" class="btn btn-off" aria-pressed="false">OFF</button>
-</div>
+  <!-- ACCESS DENIED SECTION -->
+  <div id="denied-section" style="display:none; text-align:center;">
+    <p style="color:salmon; font-weight:600;">Access denied</p>
+    <p style="font-size:13px; color:var(--muted); margin-bottom:12px;">
+      You don’t have permission to control this device.
+    </p>
+    <div class="denied-actions">
+      <button id="request-access-btn" class="btn">
+        Request Access
+      </button>
 
+      <button id="logout-denied-btn" class="btn">
+        Logout
+      </button>
+    </div>
+  </div>
 
-<div id="status" class="status" aria-live="polite">Ready</div>
+  <!-- APP SECTION -->
+  <div id="app-section" style="display:none;">
+    <div id="esp-indicator-row" style="display:flex; justify-content:center; align-items:center; gap:10px; margin-bottom:18px;">
+      <div id="esp-indicator" class="indicator offline"></div>
+      <span id="esp-status-text">ESP32: Checking...</span>
+    </div>
 
+    <div class="buttons">
+      <button id="btn-on" class="btn btn-on">ON</button>
+      <button id="btn-off" class="btn btn-off">OFF</button>
+    </div>
 
+    <div id="status" class="status">Ready</div>
 
-<footer class="appName">LazySwitch</footer>
+    <!-- ACTION BUTTONS -->
+    <div class="action-row">
+      <button id="logout-app-btn" class="btn">Logout</button>
+      <button id="admin-nav-btn" class="btn" style="display:none;">
+        Admin Panel
+      </button>
+    </div>
+  </div>
+
+   <!-- FLEX SPACER -->
+  <div class="flex-spacer"></div>
+
+  <footer class="appName">LazySwitch</footer>
 </main>
 
 
